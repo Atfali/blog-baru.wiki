@@ -1,1 +1,4 @@
-![](google.com) Welcome to the blog-baru wiki!
+Mega_pikcels_digital# 
+ Home## 
+Profil### 
+
